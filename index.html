@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garment Inventory Tracker — Synthetic Demo</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 960px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #222; }
+  .notice { background: #fff3cd; border: 1px solid #d4a017; padding: 0.75rem 1rem; border-radius: 6px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; align-items: end; }
+  .controls label { display: flex; flex-direction: column; font-size: 0.85rem; font-weight: 600; }
+  select, input[type="search"] { padding: 0.4rem; font-size: 1rem; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border: 1px solid #ccc; padding: 0.4rem 0.6rem; text-align: left; }
+  th { background: #f0f0f0; }
+  nav a { margin-right: 1rem; }
+  h2 { border-top: 1px solid #ddd; padding-top: 1rem; }
+</style>
+</head>
+<body>
+<nav><a href="index.html">Inventory Tracker</a> <a href="multimodal.html">Multimodal Feedback Demo</a></nav>
+<h1>Garment Inventory Tracker</h1>
+
+<div class="notice"><strong>Synthetic demo data.</strong> Every garment, reviewer and
+session on this page is a <strong>fictional sample</strong> made up for this
+demonstration. There are no real garments, no real reviewers and no real
+review sessions. Built by Praveen Saxena as a portfolio demo for a
+Data Analyst Intern role (fashion research).</div>
+
+<div class="controls">
+  <label>Type
+    <select id="filter-type">
+      <option value="">All types</option>
+      <option>Kurta</option><option>Saree</option><option>Shirt</option>
+      <option>Jacket</option><option>Skirt</option><option>Trousers</option>
+      <option>Dress</option><option>Scarf</option>
+    </select>
+  </label>
+  <label>Status
+    <select id="filter-status">
+      <option value="">All statuses</option>
+      <option>In Review</option><option>Ready</option><option>Needs Repair</option>
+    </select>
+  </label>
+  <label>Reviewer
+    <select id="filter-reviewer">
+      <option value="">All reviewers</option>
+      <option>Aisha Verma</option><option>Rohan Mehta</option>
+      <option>Kavya Nair</option><option>Arjun Desai</option>
+    </select>
+  </label>
+  <label>Search
+    <input type="search" id="search" placeholder="id, type, colour, reviewer…">
+  </label>
+</div>
+<p id="result-count"></p>
+
+<table>
+  <thead><tr><th>ID</th><th>Type</th><th>Size</th><th>Colour</th><th>Condition</th><th>Status</th><th>Assigned reviewer</th><th>Session date</th></tr></thead>
+  <tbody id="inventory-body"></tbody>
+</table>
+
+<h2>Assignment view — garments grouped by reviewer</h2>
+<div id="assignment-view"></div>
+
+<h2>Session schedule — sessions by date</h2>
+<div id="schedule-view"></div>
+
+<p><small>Data: 12 fictional garments. All client-side JavaScript; this page works
+offline. Source: <a href="https://github.com/Praveens0310/garment-inventory-multimodal-demo">github.com/Praveens0310/garment-inventory-multimodal-demo</a></small></p>
+
+<script src="app.js"></script>
+<script>initInventory();</script>
+</body>
+</html>

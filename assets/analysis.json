@@ -1,0 +1,58 @@
+{
+  "record_id": "MM-001",
+  "note": "SYNTHETIC sample record: fictional garment, fictional reviewer, synthetic text/image/audio. No real participants.",
+  "text": {
+    "sample": "I loved the soft cotton fabric and the rich teal colour of this kurta. The stitching feels sturdy and the fit is comfortable and flattering, with smooth seams and a neat collar. The colour stayed vibrant after washing and the buttons feel durable. Overall an excellent, well-made garment that I would happily recommend.",
+    "sentiment": {
+      "method": "lexicon-based (word-list lookup, not a trained ML model)",
+      "positive_hits": 10,
+      "negative_hits": 0,
+      "tokens": 53,
+      "score": 0.1887,
+      "label": "positive"
+    }
+  },
+  "image": [
+    {
+      "file": "swatch_teal.png",
+      "width": 240,
+      "height": 160,
+      "dominant_colour": "#088888",
+      "mean_brightness": 89.73,
+      "contrast_stddev": 0.0
+    },
+    {
+      "file": "swatch_coral.png",
+      "width": 240,
+      "height": 160,
+      "dominant_colour": "#f87858",
+      "mean_brightness": 192.6,
+      "contrast_stddev": 45.16
+    },
+    {
+      "file": "swatch_navy.png",
+      "width": 240,
+      "height": 160,
+      "dominant_colour": "#080888",
+      "mean_brightness": 51.08,
+      "contrast_stddev": 74.88
+    }
+  ],
+  "audio": {
+    "file": "sample_feedback.wav",
+    "duration_seconds": 3.0,
+    "sample_rate_hz": 16000,
+    "channels": 1,
+    "rms_volume": 0.3464,
+    "silence_ratio": 0.3333,
+    "note": "Feature analysis only \u2014 this is NOT transcription."
+  },
+  "quality_score": {
+    "detail": 2,
+    "relevance": 2,
+    "usefulness": 2,
+    "total": 6,
+    "max": 6,
+    "rubric": "0-6: detail / relevance / usefulness, 0-2 each (rubric idea reused from the sibling feedback-quality-analyzer project)"
+  }
+}
